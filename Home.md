@@ -1,3 +1,6 @@
-This is the wiki of me and Moses' computer science project.
+This is the wiki of Karl and Moses' computer science project.
 
-Here you will find the following 
+Here we will develop our computer science project for the 91906 and 91907 assignments, and eventually develop this project to a scholarship level and submit it for scholarship.
+
+
+
