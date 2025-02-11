@@ -4,3 +4,12 @@ Last time with Mr Keestra, our client, said that he will send an email to mr Gan
 
 # Tuesday
 
+I was watching a flask tutorial on Techquity. I have a baseline understanding of using flask to make a website.
+
+# Wednesday
+
+Tried to build a small project.
+
+![image](https://github.com/user-attachments/assets/fe76a9a8-e23c-466a-902b-c78df20f6429)
+
+However, a significant [issue](https://github.com/Krill-alea/Projectwithmoss/issues/7) has occurred which might stop me from starting the project entirely. I will seek help later.
