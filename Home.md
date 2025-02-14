@@ -4,7 +4,7 @@ Here we will develop our computer science project for the 91906 and 91907 assign
 
 Proposal: Address the problem of organising school events with management software designed for sports, with a range of features to make scheduling flexible.
 
-Outcome: A sports event management software run as a website
+Outcome: A sports event management software run as a website, for my client Mr Keestra.
 
 Requirements: Github repository, Visual Studio Code, Python flask
 
