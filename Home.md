@@ -2,9 +2,9 @@ This is the wiki of Karl and Moses' computer science project.
 
 Here we will develop our computer science project for the 91906 and 91907 assignments, and eventually develop this project to a scholarship level and submit it for scholarship.
 
-Proposal: Address the problem of organising school events with management software designed for sports, with a range of features to make scheduling flexible.
+# Proposal
 
-Outcome: A sports event management software run as a website, for my client Mr Keestra.
+Outcome: A sports event management website that will use HTML, CSS, Python and Javascript, with Mr Keestra as our client. 
 
 Requirements: Github repository, Visual Studio Code, Python flask
 
