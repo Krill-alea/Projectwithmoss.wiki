@@ -4,11 +4,11 @@ Here we will develop our computer science project for the 91906 and 91907 assign
 
 # Proposal
 
-**Outcome: **
+**Outcome:**
 
 Mr Keestra is me and Moses’ client. He proposes a seating arrangement planner that lets teachers import/customise seating layouts, and randomises the students. This makes seating arrangements convenient and instead can use either the imported seat layout to the corresponding block, and/or customise it to address any changes in the seats (some desks may have merged with others, the entire layout has changed, etc.).
 
-**Requirements: **
+**Requirements:**
 
 Aside from the coding tools, which are Github, Visual Studio Code, and Python flask, one of us needs to have a knack for web design to make the software accessible to the teacher who will use it. I will design the UI as I will help Moses code the website.
 
@@ -27,7 +27,7 @@ Robustness - It should have heavy customisation to accommodate for any classroom
 Cybersecurity - Although cybersecurity isn’t as significant in an application like this, it is still important to keep the user’s data safe from attackers when they navigate the website. It’s always good practice to make the site secure, and there can be exceptions where someone is capable and motivated to take a teacher’s information, even if it isn’t rational.
 
 
-**Management & version control: **
+**Management & version control:**
 
 Github Kanban charts and roadmaps, issues tab, Visual Studio Code version control (commits).
 
