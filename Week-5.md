@@ -7,3 +7,5 @@ We are currently discussing a potential approach to the seating layout UI. The e
 Here is a draft UI. We will consult with our client Mr Keestra on this.
 
 As we are also working on the design process. The timetable has been changed.
+
+![image](https://github.com/user-attachments/assets/d7739a80-7302-4eba-b950-4bc21cb7cf0f)
