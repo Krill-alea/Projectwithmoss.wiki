@@ -6,23 +6,30 @@ Here we will develop our computer science project for the 91906 and 91907 assign
 
 **Outcome:**
 
-Mr Keestra is me and Moses’ client. He proposes a seating arrangement planner that lets teachers import/customise seating layouts, and randomises the students. This makes seating arrangements convenient and instead can use either the imported seat layout to the corresponding block, and/or customise it to address any changes in the seats (some desks may have merged with others, the entire layout has changed, etc.).
+Mr Keestra is me and Moses’ client. He proposes an app which he worked on some years ago, that he created for teachers at schools to use for their classes. It is a seating arrangement planner that lets teachers import/customise seating layouts, and each seat has a draggable element in which assigns a random student to each one based on a table of the students of the class. 
+
+It also automatically makes a flipped copy of the layout so it is oriented correctly for the projector. This makes seating arrangements convenient and instead can use either the imported seat layout to the corresponding block, and/or customise it to address any changes in the seats (some desks may have merged with others, the entire layout has changed, etc.).
 
 ***
 
 **Requirements:**
 
-Aside from the coding tools, which are Github, Visual Studio Code, and Python flask, one of us needs to have a knack for web design to make the software accessible to the teacher who will use it. I will design the UI as I will help Moses code the website.
+The software needs to be easy and general enough for a teacher like one in English or primary to use it without much technical expertise. 
+
+Aside from the coding tools, which are Github, Visual Studio Code, and Python flask, we need to know how to design graphics.
+
+It needs to use KAMAR data into a relational database and should be used to 
 
 ***
 
 **Implications:**
 
+
 Legality - Make sure everything in the website is within copyright permission or not touching intellectual property at all. Schools need to be careful around copyright otherwise they’d be hurt financially, in integrity, and in reputation. A school related website “application” shouldn’t break any laws, including ones surrounding copyright infringement.
 
 Usability/readability - Since this is seating arrangement software, it should be easy for an average Joe teacher to use the website without any confusion. It should be designed to be intuitive and simple so it can be used by many teachers.
 
-Functionality - Everything should work as it should, and everything is designed to ultimately aid in seating arrangement. If it doesn’t achieve the task of making seating arrangement convenient, it won’t be added. If it makes using the website better than having to go through the work of formatting the seating in Google Drawings, putting names individually for the teacher, then it qualifies to be added as a feature. 
+Functionality - Everything should work as it should, and everything is designed to ultimately aid in seating arrangement. Every imported CSV file of the seating arrangement should have a flipped copy to make it correctly oriented for the projector. If it doesn’t achieve the task of making seating arrangement convenient, it won’t be added. If it makes using the website better than having to go through the work of formatting the seating in Google Drawings, putting names individually for the teacher, then it qualifies to be added as a feature. 
 
 Efficiency - The seating arrangement planner needs to be as easy as possible to arrange seats - ideally effortless to do so. Therefore automation plays an important role in making this website application convenient, so the teachers have to do less work on seating arrangement. Less time on seating arrangement gives teachers a bit more time and energy to work on more important things, like marking, etc.
 
