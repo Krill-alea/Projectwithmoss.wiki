@@ -5,3 +5,5 @@ We are currently discussing a potential approach to the seating layout UI. The e
 ![image](https://github.com/user-attachments/assets/9b468e1f-367f-4cc8-9449-943fe9b3957f)
 
 Here is a draft UI. We will consult with our client Mr Keestra on this.
+
+As we are also working on the design process. The timetable has been changed.
