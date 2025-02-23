@@ -1,0 +1,7 @@
+# Monday
+
+We are currently discussing a potential approach to the seating layout UI. The editor is an empty gridded canvas where a user can drag and drop tables and have a chair each. Each layout can be saved as a preset, and presets of classrooms like a Computer Science classroom can be imported to save effort. 
+
+![image](https://github.com/user-attachments/assets/9b468e1f-367f-4cc8-9449-943fe9b3957f)
+
+Here is a draft UI. We will consult with our client Mr Keestra on this.
