@@ -9,3 +9,7 @@ Here is a draft UI. We will consult with our client Mr Keestra on this.
 As we are also working on the design process. The timetable has been changed.
 
 ![image](https://github.com/user-attachments/assets/d7739a80-7302-4eba-b950-4bc21cb7cf0f)
+
+# Tuesday
+We are currently working on refining the idea of a drag-and drop and trying to find potential practical problems that exist. 
+We haven't found any issues yet; we will try to consult this idea with the client soon.
