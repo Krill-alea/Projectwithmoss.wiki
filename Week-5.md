@@ -18,6 +18,8 @@ We haven't found any issues yet; we will try to consult this idea with the clien
 
 ![image](https://github.com/user-attachments/assets/e5f7af8a-f0bb-4fe3-a736-4e4aa60f1023)
 
-A consult email sent to Mr Keestra. The reception was very positive.
+A consult email sent to Mr Keestra. 
 
 ![image](https://github.com/user-attachments/assets/959ebfbf-232f-47f7-accb-e42b4d9305c4)
+
+The reception was very positive, so we move forward from the design phase to implementing these ideas in software. we shall work on making a backbone of this application using Python Flask to deal with the database. 
