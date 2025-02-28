@@ -13,3 +13,9 @@ As we are also working on the design process. The timetable has been changed.
 # Tuesday
 We are currently working on refining the idea of a drag-and drop and trying to find potential practical problems that exist. 
 We haven't found any issues yet; we will try to consult this idea with the client soon.
+
+# Friday
+
+![image](https://github.com/user-attachments/assets/e5f7af8a-f0bb-4fe3-a736-4e4aa60f1023)
+
+A consult email sent to Mr Keestra.
