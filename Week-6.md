@@ -4,7 +4,7 @@ Moses is not here today, so I am currently working on the seating layout from la
 
 ![image](https://github.com/user-attachments/assets/0159733f-a760-4de2-a93b-de04fd485c6e)
 
-I have started on a very small and simple program that uses flask that me and Moses will work on to create the seating arrangment program.
+I have started on a very small and simple test module that uses flask that me and Moses will work on to create the seating arrangment program.
 
 ![image](https://github.com/user-attachments/assets/6f85c46f-d774-40a0-bd4d-8037035432ba)
 
