@@ -6,4 +6,7 @@ Moses is not here today, so I am currently working on the seating layout from la
 
 I have started on a very small and simple program that uses flask that me and Moses will work on to create the seating arrangment program.
 
+![image](https://github.com/user-attachments/assets/6f85c46f-d774-40a0-bd4d-8037035432ba)
+
+Here is the code to confirm that the program does use flask to run the bite size website.
  
