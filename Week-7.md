@@ -1,7 +1,7 @@
 # TUESDAY
 We're currently deciding how our program would function with a massive database consisting of all the classrooms. Teachers are able to upload seating layouts to the database. A login system will be implemented so that each teacher has their own account and login, but everyone has access to the database. This program will be optimised for laptop use as teachers use laptops for work.
 
-_**Seating Arrangement Program – Requirements **_
+_**Seating Arrangement Program – Requirements**_
 
 
 ## **1. Overview**
