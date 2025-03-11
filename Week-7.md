@@ -14,7 +14,7 @@ This program is designed to help staff manage seating arrangements via an intuit
 
 ## **2. Functional Requirements**
 
-### 2a. User Management (Minimal Authentication)
+### 2a. User Management
 
 • The system does not require public registration.
 
