@@ -1,5 +1,5 @@
 # TUESDAY
-we're currently deciding how our program would function
+We're currently deciding how our program would function
 we're planning to make a massive database consisting of all the classrooms.
 We're planning to implement a feature for teachers to upload clasroom layouts to the database
 we're planning to make a login system so that each teacher has their own account and login, but everyone has access to the database.
