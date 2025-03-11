@@ -21,7 +21,7 @@ This program is designed to help staff manage seating arrangements via an intuit
 • Staff members can log in using a shared internal passcode.
 
 
-2b. Seating Arrangement Management
+### 2b. Seating Arrangement Management
 
 • Staff can drag and drop seating elements onto a virtual floor plan.
 
@@ -36,7 +36,7 @@ This program is designed to help staff manage seating arrangements via an intuit
 • Staff can upload classroom layouts to the database
 
 
-2c. Collaboration & Data Handling
+### 2c. Collaboration & Data Handling
 
 • Multiple staff members can access and edit the same seating chart.
 
@@ -46,7 +46,7 @@ This program is designed to help staff manage seating arrangements via an intuit
 
 
 
-2d. Exporting & Sharing
+### 2d. Exporting & Sharing
 
 • Users can export seating arrangements
 
@@ -54,12 +54,12 @@ This program is designed to help staff manage seating arrangements via an intuit
 
 ## **3. Non-Functional Requirements**
 
-3a. Performance & Scalability
+### 3a. Performance & Scalability
 
 • The drag-and-drop interaction must be smooth and responsive.
 
 
-3b. Security
+### 3b. Security
 
 • Since staff are trusted, no role-based permissions are needed.
 
@@ -68,14 +68,14 @@ This program is designed to help staff manage seating arrangements via an intuit
 • The system runs internally.
 
 
-3c. Reliability & Availability
+### 3c. Reliability & Availability
 
 • The system should have 99.9% uptime when deployed.
 
 • Seating arrangements should auto-save and be recoverable in case of crashes.
 
 
-3d. Usability & Simplicity
+### 3d. Usability & Simplicity
 
 • The UI must be easy to use with minimal training.
 
