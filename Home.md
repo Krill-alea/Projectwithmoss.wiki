@@ -10,6 +10,8 @@ Mr Keestra is me and Moses’ client. He proposes an app which he worked on some
 
 It also automatically makes a flipped copy of the layout so it is oriented correctly for the projector. This makes seating arrangements convenient and instead can use either the imported seat layout to the corresponding block, and/or customise it to address any changes in the seats (some desks may have merged with others, the entire layout has changed, etc.).
 
+It is a website application which is targeted for laptop users, which is what teachers usually use.
+
 ***
 
 **Requirements:**
