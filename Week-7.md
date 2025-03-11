@@ -70,7 +70,7 @@ This program is designed to help staff manage seating arrangements via an intuit
 
 ### 3c. Reliability & Availability
 
-• The system should have 99.9% uptime when deployed.
+• The system should run every time it's deployed.
 
 • Seating arrangements should auto-save and be recoverable in case of crashes.
 
