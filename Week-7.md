@@ -1,9 +1,5 @@
 # TUESDAY
-We're currently deciding how our program would function
-we're planning to make a massive database consisting of all the classrooms.
-We're planning to implement a feature for teachers to upload clasroom layouts to the database
-we're planning to make a login system so that each teacher has their own account and login, but everyone has access to the database.
-this program will be optimised for laptop use.
+We're currently deciding how our program would function with a massive database consisting of all the classrooms. Teachers are able to upload seating layouts to the database. A login system will be implemented so that each teacher has their own account and login, but everyone has access to the database. This program will be optimised for laptop use as teachers use laptops for work.
 
 Seating Arrangement Program – Requirements Document
 
