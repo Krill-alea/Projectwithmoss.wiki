@@ -47,7 +47,8 @@ This program is designed to help staff manage seating arrangements via an intuit
 • A basic notification (e.g., “Last edited by [User] at [Time]”) can show who last modified the seating chart.
 
 
-2d Exporting & Sharing
+
+2d. Exporting & Sharing
 
 • Users can export seating arrangements
 
