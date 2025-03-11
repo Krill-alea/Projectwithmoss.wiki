@@ -12,8 +12,6 @@ Seating Arrangement Program – Requirements Document
 
 This program is designed to help staff manage seating arrangements via an intuitive drag-and-drop interface. Since all users are trusted staff, there are minimal access restrictions, and the system prioritizes usability over strict security controls.
 
-***
-
 ## **2. Functional Requirements**
 
 2a. User Management (Minimal Authentication)
@@ -54,8 +52,6 @@ This program is designed to help staff manage seating arrangements via an intuit
 
 • A print-friendly version of the seating plan will be available.
 
-***
-
 ## **3. Non-Functional Requirements**
 
 3a. Performance & Scalability
@@ -84,8 +80,6 @@ This program is designed to help staff manage seating arrangements via an intuit
 • The UI must be easy to use with minimal training.
 
 • The program should be easily accessible with laptop
-
-***
 
 ## 4. What We Are NOT Doing
 
