@@ -20,7 +20,9 @@ The software needs to be easy and general enough for a teacher like one in Engli
 
 Aside from the coding tools, which are Github, Visual Studio Code, and Python flask, we need to know how to design graphics.
 
-It needs to use KAMAR data into a relational database and should be used to 
+The program should work as follows:
+
+The user logs in
 
 ***
 
